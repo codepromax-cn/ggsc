@@ -34,7 +34,7 @@ Beta builds are published on [GitHub Releases](https://github.com/codepromax-cn/
 | Platform | Build | Download | SHA-256 |
 |---|---|---|---|
 | Android | `1.0-test.20261031` (beta) | [ggsc-release-20261031.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) (29.1 MB) · [Gitee mirror](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) | `dd20f87dfbef4be11388fcab1f45f392359dcead9937fe0e1daf81c0b475115e` |
-| Linux (x64) | `1.0.0-test.20261031` (beta) | [ggsc-1.0.0-test.20261031-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261031/ggsc-1.0.0-test.20261031-x64.AppImage) (121.5 MB) | `01c0fb427edef6ec95c7fb5ef98d517bbf4bd01a77d8ef18619bfdafc74b4e5f` |
+| Linux (x64) | `1.0.0-test.20261226` (beta) | [ggsc-1.0.0-test.20261226-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261226/ggsc-1.0.0-test.20261226-x64.AppImage) (121.5 MB) | `59eb9ee9fc6cd4d5461cf595aac262c9abdfbff2005ff18b944145fe04f6eda0` |
 | Windows (x64) | `0.1.0-test.20261031` (beta) | [GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe](https://github.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261031/GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe) (47.8 MB) · [Gitee mirror](https://gitee.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261031/GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe) | `9f9d24782574fbd94dd0c3bb3a233938747a145786ed11edd04fef3314a0f27b` |
 | iOS | — | Coming soon | — |
 | HarmonyOS | — | Coming soon | — |
@@ -45,8 +45,8 @@ Beta builds are published on [GitHub Releases](https://github.com/codepromax-cn/
 - **Android**: the APK is signed outside Play Store — allow "install unknown apps" for your browser when prompted.
 - **Linux**: make the AppImage executable, then run it:
   ```bash
-  chmod +x ggsc-1.0.0-test.20261031-x64.AppImage
-  ./ggsc-1.0.0-test.20261031-x64.AppImage
+  chmod +x ggsc-1.0.0-test.20261226-x64.AppImage
+  ./ggsc-1.0.0-test.20261226-x64.AppImage
   ```
 - **Windows**: run the NSIS installer (no administrator rights needed). On first launch, Windows SmartScreen will warn about an unknown publisher — click **More info → Run anyway** to continue. Requires Windows 10 1909 or later, x64.
 - **macOS**: open the DMG and drag the app into **Applications**. The build is unsigned — on first launch macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway** (or run `xattr -cr /Applications/GoodGoodStudyCard.app` in Terminal). Requires macOS 14.0 or later, Apple Silicon.

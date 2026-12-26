@@ -34,7 +34,7 @@
 | 平台 | 版本 | 下载 | SHA-256 |
 |---|---|---|---|
 | Android | `1.0-test.20261031`（测试版） | [ggsc-release-20261031.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) (29.1 MB) · [Gitee 镜像](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) | `dd20f87dfbef4be11388fcab1f45f392359dcead9937fe0e1daf81c0b475115e` |
-| Linux (x64) | `1.0.0-test.20261031`（测试版） | [ggsc-1.0.0-test.20261031-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261031/ggsc-1.0.0-test.20261031-x64.AppImage) (121.5 MB) | `01c0fb427edef6ec95c7fb5ef98d517bbf4bd01a77d8ef18619bfdafc74b4e5f` |
+| Linux (x64) | `1.0.0-test.20261226`（测试版） | [ggsc-1.0.0-test.20261226-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261226/ggsc-1.0.0-test.20261226-x64.AppImage) (121.5 MB) | `59eb9ee9fc6cd4d5461cf595aac262c9abdfbff2005ff18b944145fe04f6eda0` |
 | Windows (x64) | `0.1.0-test.20261031`（测试版） | [GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe](https://github.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261031/GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe) (47.8 MB) · [Gitee 镜像](https://gitee.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261031/GoodGoodStudyCard-Setup-0.1.0-test.20261031.exe) | `9f9d24782574fbd94dd0c3bb3a233938747a145786ed11edd04fef3314a0f27b` |
 | iOS | — | 即将上线 | — |
 | HarmonyOS | — | 即将上线 | — |
@@ -45,8 +45,8 @@
 - **Android**：APK 未通过 Play 商店分发——安装时按提示允许浏览器「安装未知应用」即可。
 - **Linux**：为 AppImage 添加可执行权限后运行：
   ```bash
-  chmod +x ggsc-1.0.0-test.20261031-x64.AppImage
-  ./ggsc-1.0.0-test.20261031-x64.AppImage
+  chmod +x ggsc-1.0.0-test.20261226-x64.AppImage
+  ./ggsc-1.0.0-test.20261226-x64.AppImage
   ```
 - **Windows**：双击 NSIS 安装包即可安装（无需管理员权限）。首次启动时 Windows SmartScreen 会提示「未知发布者」，点击「更多信息 → 仍要运行」继续。需要 Windows 10 1909 及以上，x64。
 - **macOS**：打开 DMG，将应用拖入「应用程序」。构建未签名——首次启动会被 macOS 拦截：打开「系统设置 → 隐私与安全性」，点击「仍要打开」（或在终端运行 `xattr -cr /Applications/GoodGoodStudyCard.app`）。需要 macOS 14.0 及以上，Apple Silicon。
