@@ -33,12 +33,12 @@
 
 | 平台 | 版本 | 下载 | SHA-256 |
 |---|---|---|---|
-| Android | `1.0-test.20261031`（测试版） | [ggsc-release-20261031.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) (29.1 MB) · [Gitee 镜像](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/ggsc-release-20261031.apk) | `dd20f87dfbef4be11388fcab1f45f392359dcead9937fe0e1daf81c0b475115e` |
+| Android | `1.0-test.20261226`（测试版） | [ggsc-release-20261226.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/ggsc-release-20261226.apk) (29.1 MB) | `cd2fca68f7143ea28e517cb7381123be9ed567d86f0c10bd60770f0bcb557e36` |
 | Linux (x64) | `1.0.0-test.20261226`（测试版） | [ggsc-1.0.0-test.20261226-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261226/ggsc-1.0.0-test.20261226-x64.AppImage) (121.5 MB) | `59eb9ee9fc6cd4d5461cf595aac262c9abdfbff2005ff18b944145fe04f6eda0` |
 | Windows (x64) | `0.1.0-test.20261226`（测试版） | [GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe](https://github.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261226/GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe) (47.8 MB) | `11be9824c33e4b8473510bc85b59cfd6bd884b914fd9e78abff86c0f1d331de2` |
 | iOS | — | 即将上线 | — |
 | HarmonyOS | — | 即将上线 | — |
-| macOS (arm64) | `1.0-test.20261031`（测试版） | [GoodGoodStudyCard-1.0-test.20261031-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/GoodGoodStudyCard-1.0-test.20261031-arm64.dmg) (6.1 MB) · [Gitee 镜像](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261031/GoodGoodStudyCard-1.0-test.20261031-arm64.dmg) | `d002eec74efe93bd33d9710be8564de12d53419735a7c37bf33da19040595814` |
+| macOS (arm64) | `1.0-test.20261226`（测试版） | [GoodGoodStudyCard-1.0-test.20261226-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) (6.2 MB) | `3fe9750854ddedf43cdb958d5603f8eef0a8146edf52ccb8cc1b90522a28d049` |
 
 **安装说明**
 
