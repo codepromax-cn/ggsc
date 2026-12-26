@@ -38,7 +38,7 @@
 | Windows (x64) | `0.1.0-test.20261226`（测试版） | [GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe](https://github.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261226/GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe) (47.8 MB) | `11be9824c33e4b8473510bc85b59cfd6bd884b914fd9e78abff86c0f1d331de2` |
 | iOS | — | 即将上线 | — |
 | HarmonyOS | — | 即将上线 | — |
-| macOS (arm64) | `1.0-test.20261226`（测试版） | [GoodGoodStudyCard-1.0-test.20261226-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) (6.2 MB) | `3fe9750854ddedf43cdb958d5603f8eef0a8146edf52ccb8cc1b90522a28d049` |
+| macOS (arm64) | `1.0-test.20261226`（测试版） | [GoodGoodStudyCard-1.0-test.20261226-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) (6.2 MB) · [Gitee 镜像](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) | `3fe9750854ddedf43cdb958d5603f8eef0a8146edf52ccb8cc1b90522a28d049` |
 
 **安装说明**
 
