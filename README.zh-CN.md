@@ -69,4 +69,4 @@
 
 ## 关于本仓库
 
-本仓库托管好好学习卡片的**发布文件与版本说明**。每个测试版都是一个带校验和的标签发布（`v<版本号>`），发布于 [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases)，并在可用时提供 [Gitee 发行版](https://gitee.com/codepromax-cn/ggsc/releases) 镜像。产品官网、牌组广场与文档请访问 [ggscard.cn](https://ggscard.cn)。
+本仓库托管好好学习卡片的**发布文件与版本说明**。后续版本统一使用按平台区分的附注标签（`<platform>-v<version>`，其中 `<platform>` 为 `android`、`ios`、`harmonyos`、`windows`、`macos` 或 `linux`；历史版本保留原有 `v<version>` 标签以免已有链接失效），并在版本说明中附上 SHA-256 校验和，发布于 [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases)，并在可用时提供 [Gitee 发行版](https://gitee.com/codepromax-cn/ggsc/releases) 镜像。产品官网、牌组广场与文档请访问 [ggscard.cn](https://ggscard.cn)。
