@@ -20,7 +20,7 @@
 - **Spaced repetition, fully transparent** — a simplified SM-2 algorithm schedules each card's optimal review time. Every rating button previews its resulting interval.
 - **Four study modes** — deck study, global due cards, favorites, and single-card study, plus a New / Learning / Mastered board for the whole library at a glance.
 - **Rich card content** — Markdown on both sides, up to 8 images per card, and 9 category colors to keep topics distinguishable.
-- **Cross-platform sharing** — export a `.ggsdeck` / `.ggscard` file and import it on Android, iOS, HarmonyOS, or Windows. No account, no server in between.
+- **Cross-platform sharing** — export a `.ggsdeck` / `.ggscard` file and import it on Android, iOS, HarmonyOS, Windows, macOS, or Linux. No account, no server in between.
 - **Home-screen widgets** — flip through cards right from the home or lock screen, no need to open the app.
 - **Study statistics** — streaks, study time, accuracy, a daily activity timeline, and per-deck performance.
 - **Offline-first, your data** — no sign-up; data lives on your device by default. A recycle bin keeps deleted content recoverable for 30 days.
@@ -29,18 +29,26 @@
 
 ## Downloads
 
-Beta builds are published on [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases) and mirrored on [Gitee Releases](https://gitee.com/codepromax-cn/ggsc/releases) (recommended for users in mainland China). Store listings for the stable release are on the way.
+Beta builds are published on [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases) and mirrored on [Gitee Releases](https://gitee.com/codepromax-cn/ggsc/releases) where available (recommended for users in mainland China). Linux and Windows `20261226` builds are currently GitHub-only. Store listings for the stable release are on the way.
 
 | Platform | Build | Download | SHA-256 |
 |---|---|---|---|
-| Android | `1.0-test.20261226` (beta) | [ggsc-release-20261226.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/ggsc-release-20261226.apk) (29.1 MB) | `cd2fca68f7143ea28e517cb7381123be9ed567d86f0c10bd60770f0bcb557e36` |
+| Android | `1.0-test.20261226` (beta) | [ggsc-release-20261226.apk](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/ggsc-release-20261226.apk) (29.1 MB) · [Gitee mirror](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/ggsc-release-20261226.apk) | `cd2fca68f7143ea28e517cb7381123be9ed567d86f0c10bd60770f0bcb557e36` |
 | Linux (x64) | `1.0.0-test.20261226` (beta) | [ggsc-1.0.0-test.20261226-x64.AppImage](https://github.com/codepromax-cn/ggsc/releases/download/v1.0.0-test.20261226/ggsc-1.0.0-test.20261226-x64.AppImage) (121.5 MB) | `59eb9ee9fc6cd4d5461cf595aac262c9abdfbff2005ff18b944145fe04f6eda0` |
 | Windows (x64) | `0.1.0-test.20261226` (beta) | [GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe](https://github.com/codepromax-cn/ggsc/releases/download/v0.1.0-test.20261226/GoodGoodStudyCard-Setup-0.1.0-test.20261226.exe) (47.8 MB) | `11be9824c33e4b8473510bc85b59cfd6bd884b914fd9e78abff86c0f1d331de2` |
+| macOS (arm64) | `1.0-test.20261226` (beta) | [GoodGoodStudyCard-1.0-test.20261226-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) (6.2 MB) · [Gitee mirror](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) | `3fe9750854ddedf43cdb958d5603f8eef0a8146edf52ccb8cc1b90522a28d049` |
 | iOS | — | Coming soon | — |
 | HarmonyOS | — | Coming soon | — |
-| macOS (arm64) | `1.0-test.20261226` (beta) | [GoodGoodStudyCard-1.0-test.20261226-arm64.dmg](https://github.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) (6.2 MB) · [Gitee mirror](https://gitee.com/codepromax-cn/ggsc/releases/download/v1.0-test.20261226/GoodGoodStudyCard-1.0-test.20261226-arm64.dmg) | `3fe9750854ddedf43cdb958d5603f8eef0a8146edf52ccb8cc1b90522a28d049` |
 
 **Install notes**
+
+Before installing or bypassing OS warnings, verify the downloaded file against the SHA-256 checksum above:
+
+- **macOS**: `shasum -a 256 <file>`
+- **Linux**: `sha256sum <file>`
+- **Windows (PowerShell)**: `Get-FileHash <file> -Algorithm SHA256`
+
+Then follow the steps for your platform:
 
 - **Android**: the APK is signed outside Play Store — allow "install unknown apps" for your browser when prompted.
 - **Linux**: make the AppImage executable, then run it:
@@ -49,17 +57,7 @@ Beta builds are published on [GitHub Releases](https://github.com/codepromax-cn/
   ./ggsc-1.0.0-test.20261226-x64.AppImage
   ```
 - **Windows**: run the NSIS installer (no administrator rights needed). On first launch, Windows SmartScreen will warn about an unknown publisher — click **More info → Run anyway** to continue. Requires Windows 10 1909 or later, x64.
-- **macOS**: open the DMG and drag the app into **Applications**. The build is unsigned — on first launch macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway** (or run `xattr -cr /Applications/GoodGoodStudyCard.app` in Terminal). Requires macOS 14.0 or later, Apple Silicon.
-
-## Screenshots
-
-<!-- Drop app screenshots into docs/ and uncomment:
-<p align="center">
-  <img src="docs/screenshot-study.png" width="270" alt="Study flow">
-  <img src="docs/screenshot-deck.png" width="270" alt="Deck detail">
-  <img src="docs/screenshot-board.png" width="270" alt="Board">
-</p>
--->
+- **macOS**: open the DMG and drag the app into **Applications**. The build is unsigned — on first launch macOS blocks it: open **System Settings → Privacy & Security** and click **Open Anyway** (or run `xattr -dr com.apple.quarantine /Applications/GoodGoodStudyCard.app` in Terminal). Requires macOS 14.0 or later, Apple Silicon.
 
 ## Website & deck gallery
 
@@ -71,4 +69,4 @@ Visit **[ggscard.cn](https://ggscard.cn)** — the project's home on the web:
 
 ## About this repository
 
-This repository hosts **release binaries and release notes** for Good Good Study Card. Each beta drop is a tagged release (`v<version>`) with its checksums in the release notes, published on [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases) and [Gitee Releases](https://gitee.com/codepromax-cn/ggsc/releases). For the product website, deck gallery, and documentation, see [ggscard.cn](https://ggscard.cn).
+This repository hosts **release binaries and release notes** for Good Good Study Card. Each beta drop is a tagged release (`v<version>`) with its checksums in the release notes, published on [GitHub Releases](https://github.com/codepromax-cn/ggsc/releases) with [Gitee Releases](https://gitee.com/codepromax-cn/ggsc/releases) mirrors where available. For the product website, deck gallery, and documentation, see [ggscard.cn](https://ggscard.cn).
